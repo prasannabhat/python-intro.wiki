@@ -1,0 +1,2 @@
+* **Introduction to classes**  
+http://realmike.org/blog/2010/07/18/introduction-to-new-style-classes-in-python/
